@@ -1,0 +1,7 @@
+player_hand,dealer_upcard,s17_best_action,s17_best_ev,s17_alt_ev,h17_best_action,h17_best_ev,h17_alt_ev
+Hard 11,A,hit,0.143158,0.110118,double,0.104984,0.103129
+Soft 18 (A-7),2,stand,0.120709,0.118523,double,0.113701,0.109440
+Soft 19 (A-8),6,stand,0.495916,0.478982,double,0.460449,0.452838
+Hard 15,A,hit,-0.479961,-0.500000,surrender,-0.500000,-0.506655
+Hard 17,A,stand,-0.477863,-0.500000,surrender,-0.500000,-0.514596
+Pair 8-8,A,split,-0.364994,-0.500000,surrender,-0.500000,-0.514646

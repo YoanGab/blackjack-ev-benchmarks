@@ -1,0 +1,23 @@
+id,player_hand,dealer_upcard,basic_play_s17,deviation_play,trigger_s17,trigger_h17,trigger_enhc
+I18-01,Any,A,No Insurance,Take Insurance,>= +3,>= +3,>= +3
+I18-02,16,10,Hit,Stand,>= 0,>= 0,>= 0
+I18-03,15,10,Hit,Stand,>= +4,>= +4,>= +4
+I18-04,10-10,5,Stand,Split,>= +5,>= +5,>= +5
+I18-05,10-10,6,Stand,Split,>= +4,>= +4,>= +4
+I18-06,10,10,Hit,Double,>= +4,>= +4,>= +6
+I18-07,12,3,Hit,Stand,>= +2,>= +2,>= +2
+I18-08,12,2,Hit,Stand,>= +3,>= +3,>= +3
+I18-09,11,A,Hit,Double,>= +1,basic_strategy,>= +3
+I18-10,9,2,Hit,Double,>= +1,>= +1,>= +1
+I18-11,10,A,Hit,Double,>= +4,>= +3,>= +6
+I18-12,9,7,Hit,Double,>= +3,>= +3,>= +3
+I18-13,16,9,Hit,Stand,>= +5,>= +5,>= +5
+I18-14,13,2,Stand,Hit,<= -2 (stand index -1),<= -2 (stand index -1),<= -2 (stand index -1)
+I18-15,12,4,Stand,Hit,<= -1 (stand index 0),<= -1 (stand index 0),<= -1 (stand index 0)
+I18-16,12,5,Stand,Hit,<= -3 (stand index -2),<= -3 (stand index -2),<= -3 (stand index -2)
+I18-17,12,6,Stand,Hit,<= -2 (stand index -1),<= -4 (stand index -3),<= -2 (stand index -1)
+I18-18,13,3,Stand,Hit,<= -3 (stand index -2),<= -3 (stand index -2),<= -3 (stand index -2)
+FAB4-01,14,10,Hit,Surrender,>= +3,>= +3,disabled
+FAB4-02,15,10,Surrender,Hit,<= -1 (surrender >= 0),<= -1 (surrender >= 0),disabled
+FAB4-03,15,9,Hit,Surrender,>= +2,>= +2,disabled
+FAB4-04,15,A,Hit,Surrender,>= +1,>= 0 (basic),disabled
